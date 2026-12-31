@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mohd Asad | Portfolio</title>
+  <meta name="description" content="Mohd Asad, a first year undergraduate student at IIT Kharagpur.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="site-header">
+    <nav class="nav" aria-label="Main">
+      <a href="#top" class="nav__logo"><img src="assets/profilepic.png" alt="Asad logo"></a>
+
+      <!-- CSS-only mobile menu toggle -->
+      <input type="checkbox" id="menu-toggle" class="nav__toggle">
+      <label for="menu-toggle" class="nav__burger" aria-label="Toggle menu"><span></span><span></span><span></span></label>
+
+      <ul class="nav__links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Focus areas</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <ul class="socials">
+        
+        <li><a href="https://instagram.com/mohd.asad0007" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a></li>
+        <li><a href="https://linkedin.com/in/mohd-asad-3103033b7" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.4 2H3.6A1.6 1.6 0 0 0 2 3.6v16.8A1.6 1.6 0 0 0 3.6 22h16.8a1.6 1.6 0 0 0 1.6-1.6V3.6A1.6 1.6 0 0 0 20.4 2zM8 19H5V9.5h3zM6.5 8.2a1.7 1.7 0 1 1 0-3.4 1.7 1.7 0 0 1 0 3.4zM19 19h-3v-4.6c0-1.1 0-2.5-1.5-2.5S12.9 13 12.9 14.3V19h-3V9.5h2.8v1.3c.4-.8 1.4-1.5 2.8-1.5 3 0 3.5 2 3.5 4.5z"/></svg></a></li>
+        <li><a href="https://github.com/coder-asad" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.2.8-.6v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .4.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+      <div class="hero__text">
+        <p class="hero__name">Hi, I'm Mohd Asad</p>
+       <h1>A first-year UG student at IIT Kharagpur.</h1>
+        <p>Aspiring web developer, not just learning code but finding out what I can create with it.</p>
+
+    
+        <div class="actions">
+          <a class="button" href="mailto:mohd.asadjhs@gmail.com">Email me</a>
+          <a class="text-link" href="#projects">See projects</a>
+        </div>
+      </div>
+      <figure class="hero__photo">
+        <img src="assets/profilepic.png" alt="Portrait of Mohd Asad">
+      </figure>
+    </section>
+
+    <!-- ===== ABOUT & SKILLS ===== -->
+    <section id="about" class="section">
+      <h2>About me</h2>
+      <div class="about">
+        <article class="card about__bio">
+          <h3>Hi, I'm Asad</h3>
+          <p>I'm a first-year undergraduate student of the department of Bioscience and Biotechnology enrolled in its B.Tech course at IIT Kharagpur. I am learning to build for the web. I enjoy turning ideas into clean, fast and accessible interfaces, and I'm working my way from HTML and CSS up to full-stack development.</p>
+          <p>Outside of code, I like to play chess, cricket and BR Games.</p>
+        </article>
+        <dl class="skills">
+          <div><dt>HTML5</dt><dd>Semantic, accessible markup</dd></div>
+          <div><dt>CSS3</dt><dd>Flexbox, Grid and responsive design</dd></div>
+          <div><dt>JavaScript</dt><dd>Currently learning</dd></div>
+          <div><dt>C++</dt><dd>Learning DSA</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ===== Focus Areas ===== -->
+    <section id="services" class="section">
+      <h2>Focus areas</h2>
+      <div class="grid">
+        <article class="card"><h3>Web Development</h3><p>Building responsive, accessible pages with HTML and CSS, and now learning JavaScript to make them interactive.</p></article>
+        <article class="card"><h3>DSA in C++</h3><p>Practising problem solving with core data structures and algorithms, one concept at a time.</p></article>
+        <article class="card"><h3>AI / ML</h3><p>Exploring the basics of machine learning and how it can be applied to real problems.</p></article>
+      </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section id="projects" class="section">
+      <h2>Projects</h2>
+      <div class="grid grid--projects">
+        <article class="card project">
+          <h3>Expense Tracker</h3>
+          <p>A simple, responsive, browser-based Expense Tracker built using HTML, CSS, and JavaScript.</p>
+          <a href="https://sprightly-biscotti-908d32.netlify.app" target="_blank" rel="noopener noreferrer">View Expense Tracker</a>
+        </article>
+        <article class="card project">
+          <h3>Live Weather Viewer</h3>
+          <h5>Weather or Whether</h5>
+          <p>An app that displays real-time weather updates, city searches, and temperature details.</p>
+          <a href="https://benevolent-eclair-036fff.netlify.app" target="_blank" rel="noopener noreferrer">Weather OR Whether</a>
+        </article>
+        <article class="card project">
+          <h3>Anime Explorer</h3>
+          <h5>Aniscope</h5>
+          <p>Discover trending anime and movies with search, genre filters and saved favorites, built with React and Tailwind CSS using the AniList API.</p>
+          <a href="https://aniscope-three.vercel.app/" target="_blank" rel="noopener noreferrer">View Aniscope</a>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER / CONTACT ===== -->
+  <footer id="contact" class="footer">
+    <div class="footer__inner">
+      <div>
+        <h2>Contact me</h2>
+        <p><a href="mailto:mohd.asadjhs@gmail.com">mohd.asadjhs@gmail.com</a></p>
+      </div>
+      <ul class="footer__links">
+        <li><a href="https://linkedin.com/in/mohd-asad-3103033b7" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="https://github.com/coder-asad" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://instagram.com/mohd.asad0007" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+      </ul>
+    </div>
+    <p class="footer__copy">&copy; 2026 Mohd Asad. Built with HTML and CSS.</p>
+  </footer>
+
+</body>
+</html>
